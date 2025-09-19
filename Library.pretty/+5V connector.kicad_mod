@@ -1,0 +1,80 @@
+(footprint "+5V connector"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b07e840d-19e5-4513-8e68-1bd4494263a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "+5V connector"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f19df08-1f77-478e-925d-47a8b4cc9b1c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e3f7bd1d-f03f-40af-b7b1-2a26c7b8aa86")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91389b68-204c-46a6-88c1-954f76608781")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(pad "5V" smd roundrect
+		(at -5 0 270)
+		(size 7 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_paste_margin 0.1016)
+		(solder_paste_margin_ratio -0)
+		(thermal_bridge_angle 45)
+		(uuid "926bae99-3a1f-4664-9015-c653ccf73fb3")
+	)
+	(pad "GND" smd roundrect
+		(at 5 0 270)
+		(size 7 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0.1016)
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 45)
+		(uuid "cedb2257-589e-4a09-9f61-9bacca73784a")
+	)
+	(embedded_fonts no)
+)
